@@ -1,0 +1,177 @@
+.fbas-wrap .fbas-intro {
+	max-width: 860px;
+	font-size: 14px;
+}
+
+.fbas-table-wrap {
+	margin-top: 16px;
+	overflow-x: auto;
+}
+
+.fbas-table {
+	min-width: 1040px;
+}
+
+.fbas-table th {
+	font-weight: 600;
+}
+
+.fbas-table td {
+	vertical-align: top;
+	padding-top: 14px;
+	padding-bottom: 14px;
+}
+
+.fbas-table .fbas-col-label {
+	width: 15%;
+}
+
+.fbas-table .fbas-col-target {
+	width: 30%;
+}
+
+.fbas-table .fbas-col-icon {
+	width: 14%;
+}
+
+.fbas-table .fbas-col-capability {
+	width: 14%;
+}
+
+.fbas-table .fbas-col-position {
+	width: 8%;
+}
+
+.fbas-table .fbas-col-enabled {
+	width: 6%;
+}
+
+.fbas-table .fbas-col-actions {
+	width: 6%;
+	text-align: right;
+}
+
+.fbas-table .fbas-label-input,
+.fbas-table .fbas-folder-select,
+.fbas-table .fbas-capability-input,
+.fbas-table .fbas-url-input,
+.fbas-table .fbas-type-select {
+	width: 100%;
+	max-width: 100%;
+}
+
+.fbas-type-select {
+	margin-bottom: 8px;
+}
+
+.fbas-target[hidden] {
+	display: none !important;
+}
+
+.fbas-url-help {
+	display: block;
+	margin-top: 5px;
+	color: #646970;
+	font-size: 12px;
+	line-height: 1.4;
+}
+
+.fbas-icon-cell {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.fbas-icon-preview {
+	display: inline-flex;
+	flex: 0 0 20px;
+	align-items: center;
+	justify-content: center;
+	width: 20px;
+	height: 20px;
+	color: #2271b1;
+}
+
+.fbas-icon-preview svg {
+	display: block;
+	width: 20px;
+	height: 20px;
+}
+
+.fbas-icon-preview .dashicons {
+	width: 20px;
+	height: 20px;
+	font-size: 20px;
+	line-height: 20px;
+}
+
+.fbas-folder-path {
+	display: block;
+	margin-top: 5px;
+	color: #646970;
+	font-size: 12px;
+	line-height: 1.4;
+}
+
+.fbas-open-link {
+	display: inline-block;
+	margin-top: 6px;
+	font-size: 12px;
+}
+
+.fbas-warning {
+	display: block;
+	margin-top: 5px;
+	color: #b32d2e;
+	font-size: 12px;
+	line-height: 1.4;
+}
+
+.fbas-row--warning {
+	background: #fcf9e8;
+}
+
+.fbas-switch {
+	display: inline-flex;
+	align-items: center;
+	min-height: 30px;
+}
+
+.fbas-table .fbas-remove-row {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 32px;
+	padding: 0 6px;
+}
+
+.fbas-table .fbas-remove-row .dashicons {
+	font-size: 18px;
+	width: 18px;
+	height: 18px;
+	line-height: 18px;
+	color: #b32d2e;
+}
+
+.fbas-help {
+	max-width: 860px;
+	color: #646970;
+}
+
+.fbas-empty-row td {
+	padding: 18px 12px;
+	color: #646970;
+	font-style: italic;
+}
+
+.fbas-credit {
+	margin-top: 28px;
+	color: #646970;
+	font-size: 12px;
+}
+
+@media screen and (max-width: 782px) {
+	.fbas-table {
+		min-width: 920px;
+	}
+}
